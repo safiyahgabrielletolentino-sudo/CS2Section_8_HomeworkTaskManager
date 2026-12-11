@@ -1,0 +1,284 @@
+Project Proposal First Draft Template
+Project Milestone 1: Develop the First Draft of the Project Proposal
+Homework and Task Manager
+
+
+Presented by: Fortuna, Jeana Liz R., Lagmay, Brian Silveris, Tolentino, Safiyah Gabrielle P.
+
+2. Brief Description
+Description: The Homework and Task Manager is an application designed to help students organize, manage, and keep track of their homework, assignments, and school tasks. It allows users to add new tasks, view their saved tasks, edit task details, delete tasks, and update their completion status.
+The application stores task information in a JSON file so users can access their saved records even after closing the program. It also provides summaries of completed, pending, and overdue tasks to help students monitor their academic responsibilities and manage their time more effectively.
+
+3. Problem Statement
+Problem Identified: Students often have difficulty organizing and remembering their homework, assignments, and upcoming deadlines, especially when they have multiple subjects and activities. Some students rely on handwritten notes or memory, which can make it difficult to track unfinished tasks and prioritize assignments.
+The Homework and Task Manager aims to address this problem by providing a centralized application where students can record, organize, and monitor their school tasks. It helps users keep track of deadlines, identify pending assignments, and monitor their progress.
+
+
+
+
+
+
+
+
+Target Users / Beneficiaries:
+Junior High School Students: Students who need to keep track of homework, projects, quizzes, and other academic deadlines.
+Senior High School Students: Students who manage multiple subjects and academic requirements and need an organized way to monitor their tasks.
+Students Who Struggle with Organization: Students who often forget deadlines, have difficulty prioritizing assignments, or need help managing their academic responsibilities.
+Teachers and Parents: Individuals who guide students in completing their schoolwork, developing time-management skills, and maintaining responsibility for their academic tasks.
+
+
+4. Outline of Features
+(List and describe the main features of your application. Ensure that the proposed features make meaningful use of persistent data—data that is stored and can be accessed again even after closing the application.)
+Feature
+Description
+Persistent Data Used
+1. Add Task
+Allows users to add homework and assignments by entering the task name, subject, description, due date, and priority level.
+Task name, subject, description, due date, priority, and status
+2. View and Search Tasks
+Displays all saved tasks and allows users to search for specific assignments or filter tasks by subject and status.
+Saved task records, subject, and completion status
+3. Edit and Delete Tasks
+Allows users to update task information, change deadlines, modify priority levels, or delete tasks that are no longer needed.
+Task ID and updated task information
+4. Task Progress and Summary
+Allows users to mark assignments as completed and displays the number of completed, pending, and overdue tasks, along with a summary of their progress.
+Task status, due dates, and saved task records
+
+
+5. Description of Data to be Collected and Stored as Persistent Data (Optional)
+(Identify the information/data that your application will collect, store, and retrieve. These data should support the features and functionality of your proposed application.)
+Note: The identified data fields may still be revised and finalized during the Third Quarter, as the concepts of database design and data management will be discussed further during that period. 
+Data Field
+Description
+Purpose/Use
+Task ID
+Unique identification number assigned to each task.
+Identifies individual tasks when editing or deleting records.
+Task Name
+Name or title of the homework or assignment.
+Identifies the task.
+Subject
+School subject related to the assignment.
+Organizes and filters tasks by subject.
+Description
+Additional details or instructions about the assignment.
+Provides information about what needs to be completed.
+Date Created
+Date when the task was added.
+Records when the assignment was entered.
+Due Date
+Deadline for completing the assignment.
+Helps users monitor upcoming and overdue deadlines.
+Priority Level
+Importance of the task, categorized as High, Medium, or Low.
+Helps users organize tasks according to importance.
+Status
+Current progress of the task, categorized as Pending or Completed.
+Tracks whether an assignment has been finished.
+
+
+
+
+Example:
+Data Field
+Description
+Purpose/Use
+User ID
+Unique identifier of the user
+Used for user account management
+Task Name
+Name of the saved task
+Used to display and manage tasks
+
+
+6. Sample Wireframe of the Application
+(Create a simple sketch or layout of your proposed application interface. The wireframe should show the possible screens, buttons, input fields, and navigation flow of the application.)
+Main Menu:
+========================================
+        HOMEWORK AND TASK MANAGER
+========================================
+
+[1] Add New Task
+[2] View All Tasks
+[3] Search / Filter Tasks
+[4] Edit Task
+[5] Delete Task
+[6] Mark Task as Completed
+[7] View Task Summary
+[0] Exit
+
+----------------------------------------
+Enter your choice: _
+
+
+
+Wireframe / Flowchart Area:
+           START
+             |
+             v
+          MAIN MENU
+             |
+ +-----------+-----------+
+ |           |           |
+ v           v           v
+Add Task  View Tasks   Search Tasks
+ |              |              |
+ v              v              v
+Enter Details    Display    Enter Search
+  |              Records      Keyword
+  v                |              |
+Validate Data      |              v           .   
+  |                |        Show Results
+  v                |              |
+Save to JSON       |              |   
+  |                |              |
+  +----------------+--------------+
+                   |
+                   v
+              Return to
+              Main Menu
+                   |
+       +-----------+-----------+
+       |           |           |
+       v           v           v
+.  Edit Task   Delete Task   Mark Completed
+       |           |           |
+       v           v           v
+  Update Data  Remove Data  Update Status
+       |            |            | 
+       +------------+------------+
+                    |
+                    v
+              View Summary
+                    |
+                    v
+          Display Task Statistics
+                    |
+                    v
+               Return to Menu
+                    |
+                    v
+                  EXIT
+
+Part 2: Expected Output
+
+Sample Text Summary:
+
+========================================
+              TASK SUMMARY
+========================================
+
+Total Tasks:              15
+Completed Tasks:          8
+Pending Tasks:            5
+Overdue Tasks:            2
+
+Completion Rate:       53.33%
+
+========================================
+         TASKS BY SUBJECT
+========================================
+
+Mathematics:                4
+Science:                    3
+English:                    3
+Computer Science:           2
+Social Studies:             3
+
+========================================
+
+Sample Visual Output:
+
+Task Distribution by Status
+
+Completed  | ######## 8
+Pending    | #####    5
+Overdue    | ##       2
+
+The application will display a visual summary showing the number of completed, pending, and overdue assignments. It will also show task distribution by subject to help users understand their workload.
+Screen Description:
+Screen 1: Main Menu. Displays the available options for managing homework and assignments.
+Screen 2: Task Management. Allows users to add, view, search, edit, delete, and update their tasks.
+Screen 3: Task Summary. Displays task statistics, completion rates, and visual summaries of academic progress.
+
+7. Task Schedule and Assigned Team Members
+Task/Activity
+Assigned Member(s)
+Target Date
+Status
+Project planning
+All Members
+December 10, 2026
+Done
+Feature development
+Fortuna and Lagmay
+December 10, 2026
+Done
+Data design
+Lagmay and Tolentino
+December 10, 2026
+Done
+Wireframe creation
+Tolentino
+December 10, 2026
+Done
+Documentation
+Fortuna and Tolentino
+December 10, 2026
+Done
+Testing and Debugging
+All Members
+December 10, 2026
+Done
+Final Review
+All Members
+December 10, 2026
+Done
+
+
+
+
+
+
+
+8. Additional Notes / Considerations
+The application will use a JSON file to store task records permanently.
+The program will support Create, Read, Update, and Delete (CRUD) operations.
+The application will validate user inputs to prevent invalid dates, missing information, and incorrect menu selections.
+The program will automatically identify overdue tasks by comparing their due dates with the current date.
+The application will calculate task statistics, including total tasks, completed tasks, pending tasks, overdue tasks, and completion rate.
+The application will provide simple and understandable menus so students can easily navigate its features.
+The project will use Python functions, arguments, iterative control structures, arrays or lists, and appropriate programming libraries.
+The project will undergo testing to ensure that task records are correctly saved, retrieved, edited, and deleted.
+The application is intended for academic organization and task monitoring.
+
+ADDITIONAL PROJECT REQUIREMENTS
+Data Analysis Techniques
+The application will use descriptive statistics to generate meaningful information about students' assignments.
+Total Tasks: Counts all recorded assignments.
+Completion Rate: Calculates the percentage of completed tasks.
+Pending Tasks: Counts assignments that are not yet completed and are not overdue.
+Overdue Tasks: Counts unfinished assignments past their deadlines.
+Tasks by Subject: Compares the number of assignments in each subject.
+CRUD Operations
+Operation
+Application Function
+Create
+Add a new homework or assignment record.
+Read
+View and search saved task records.
+Update
+Edit task details or change completion status.
+Delete
+Remove an existing task record.
+
+Testing and Input Validation
+The group will test the application using different inputs and situations.
+Check whether new tasks are saved correctly.
+Check whether saved tasks remain available after reopening the program.
+Check whether editing and deleting tasks work properly.
+Prevent users from entering incomplete task information.
+Check whether invalid dates and menu choices are rejected.
+Verify whether task summaries and completion rates are calculated correctly.
+
